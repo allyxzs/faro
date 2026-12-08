@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faro-dupes"
+version = "1.0.0"
+description = "Faro: read-only duplicate and similar image finder"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "allyxzs"}]
+dependencies = ["rich>=13.7"]
+
+[project.optional-dependencies]
+images = ["Pillow>=10.0"]
+
+[project.scripts]
+faro = "faro.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
